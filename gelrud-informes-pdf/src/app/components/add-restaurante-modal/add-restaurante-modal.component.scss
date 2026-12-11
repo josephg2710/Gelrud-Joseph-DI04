@@ -1,0 +1,19 @@
+ion-toolbar,
+ion-list {
+  --background: var(--guia-superficie);
+  background: var(--guia-superficie);
+}
+
+ion-content { --background: var(--guia-fondo); }
+
+ion-list {
+  border: 1px solid var(--guia-borde);
+  border-radius: .75rem;
+}
+
+ion-item {
+  --background: var(--guia-superficie);
+  --border-color: var(--guia-borde);
+}
+
+ion-button { min-height: 44px; }

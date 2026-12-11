@@ -1,0 +1,19 @@
+:root {
+  --guia-fondo: #f3f6f7;
+  --guia-superficie: #fff;
+  --guia-suave: #eaf3f3;
+  --guia-borde: #cfdcde;
+  --guia-acento: #175c63;
+  --guia-cabecera-tabla: #19444b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --guia-fondo: #10191c;
+    --guia-superficie: #172326;
+    --guia-suave: #213438;
+    --guia-borde: #3b5559;
+    --guia-acento: #9cddda;
+    --guia-cabecera-tabla: #254f55;
+  }
+}

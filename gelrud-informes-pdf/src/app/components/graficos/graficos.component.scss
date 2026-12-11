@@ -1,0 +1,35 @@
+.graficos-grid {
+  padding: 0;
+  margin-top: 8px;
+}
+
+.sin-datos {
+  border-radius: .65rem;
+  margin-top: 16px;
+}
+
+.chart-card {
+  --background: #fff;
+  border-radius: .75rem;
+  box-shadow: none;
+  margin: 8px 0;
+  border: 1px solid var(--guia-borde);
+
+  ion-card-content {
+    padding: 20px 16px 16px;
+  }
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+
+  &.chart-bar             { height: 280px; }
+  &.chart-line            { height: 280px; }
+  &.chart-horizontal      { height: 320px; }
+  &.chart-donut-full      { height: 400px; }
+}
+
+@media (max-width: 599px) {
+  .chart-card ion-card-content { padding-inline: .5rem; }
+}
